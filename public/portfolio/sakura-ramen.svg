@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Sakura Ramen concept">
+  <defs>
+    <linearGradient id="sr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFEDD5"/>
+      <stop offset="1" stop-color="#FDBA74"/>
+    </linearGradient>
+    <linearGradient id="sr-bowl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9A1C1C"/>
+      <stop offset="1" stop-color="#5B0F0F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sr-bg)"/>
+
+  <!-- decorative petals -->
+  <g fill="#FDA4AF" opacity="0.55">
+    <circle cx="180" cy="160" r="14"/>
+    <circle cx="240" cy="220" r="9"/>
+    <circle cx="980" cy="120" r="11"/>
+    <circle cx="1050" cy="200" r="16"/>
+    <circle cx="120" cy="600" r="10"/>
+    <circle cx="1080" cy="640" r="13"/>
+  </g>
+
+  <!-- steam -->
+  <g fill="none" stroke="#7C2D12" stroke-width="6" stroke-linecap="round" opacity="0.55">
+    <path d="M520 240 C 540 200 480 160 520 110"/>
+    <path d="M620 250 C 640 200 580 160 620 110"/>
+    <path d="M720 240 C 740 200 680 160 720 110"/>
+  </g>
+
+  <!-- bowl -->
+  <ellipse cx="600" cy="490" rx="280" ry="48" fill="#7C2D12" opacity="0.25"/>
+  <path d="M320 420 H880 A 280 220 0 0 1 320 420 Z" fill="url(#sr-bowl)"/>
+  <ellipse cx="600" cy="420" rx="280" ry="46" fill="#0F1419"/>
+  <ellipse cx="600" cy="420" rx="240" ry="34" fill="#F5DEB3"/>
+
+  <!-- noodles -->
+  <g stroke="#FDE68A" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M420 415 C 480 400 540 430 600 410 S 720 400 780 420"/>
+    <path d="M430 422 C 490 410 560 432 610 418 S 730 410 770 425"/>
+    <path d="M440 410 C 500 396 550 426 600 416 S 720 412 760 418"/>
+  </g>
+
+  <!-- toppings: egg -->
+  <ellipse cx="500" cy="412" rx="48" ry="22" fill="#FFFBEB"/>
+  <ellipse cx="500" cy="412" rx="20" ry="10" fill="#F59E0B"/>
+  <!-- toppings: chashu -->
+  <rect x="640" y="395" width="100" height="34" rx="8" fill="#9A3412"/>
+  <rect x="640" y="395" width="100" height="6" rx="3" fill="#FDBA74"/>
+  <!-- nori -->
+  <rect x="690" y="380" width="40" height="50" fill="#0F172A" transform="rotate(8 710 405)"/>
+  <!-- scallion -->
+  <g fill="#10B981">
+    <circle cx="560" cy="408" r="4"/>
+    <circle cx="580" cy="416" r="4"/>
+    <circle cx="610" cy="402" r="4"/>
+    <circle cx="660" cy="416" r="4"/>
+  </g>
+
+  <!-- chopsticks -->
+  <rect x="800" y="320" width="220" height="8" fill="#92400E" transform="rotate(-10 800 320)"/>
+  <rect x="800" y="340" width="220" height="8" fill="#92400E" transform="rotate(-10 800 340)"/>
+
+  <!-- wordmark -->
+  <text x="600" y="700" font-family="Georgia, serif" font-size="56" font-weight="500" fill="#7C2D12" text-anchor="middle">Sakura Ramen</text>
+  <text x="600" y="740" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#9A3412" text-anchor="middle" letter-spacing="4">F&amp;B · RESTAURANT</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Lumen Yoga concept">
+  <defs>
+    <linearGradient id="ly-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ECFDF5"/>
+      <stop offset="1" stop-color="#A7F3D0"/>
+    </linearGradient>
+    <radialGradient id="ly-glow" cx="50%" cy="42%" r="40%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#ly-bg)"/>
+  <rect width="1200" height="800" fill="url(#ly-glow)"/>
+
+  <!-- horizon line -->
+  <line x1="0" y1="540" x2="1200" y2="540" stroke="#065F46" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- lotus petals (8-fold) -->
+  <g transform="translate(600 380)" fill="#10B981" opacity="0.85">
+    <g>
+      <ellipse cx="0" cy="-110" rx="36" ry="100" fill="#34D399"/>
+      <ellipse cx="0" cy="-110" rx="20" ry="90" fill="#10B981"/>
+    </g>
+    <g transform="rotate(45)">
+      <ellipse cx="0" cy="-110" rx="32" ry="90" fill="#10B981"/>
+    </g>
+    <g transform="rotate(-45)">
+      <ellipse cx="0" cy="-110" rx="32" ry="90" fill="#10B981"/>
+    </g>
+    <g transform="rotate(90)">
+      <ellipse cx="0" cy="-110" rx="32" ry="90" fill="#059669"/>
+    </g>
+    <g transform="rotate(-90)">
+      <ellipse cx="0" cy="-110" rx="32" ry="90" fill="#059669"/>
+    </g>
+    <g transform="rotate(135)">
+      <ellipse cx="0" cy="-110" rx="32" ry="90" fill="#047857" opacity="0.7"/>
+    </g>
+    <g transform="rotate(-135)">
+      <ellipse cx="0" cy="-110" rx="32" ry="90" fill="#047857" opacity="0.7"/>
+    </g>
+    <g transform="rotate(180)">
+      <ellipse cx="0" cy="-110" rx="28" ry="80" fill="#065F46" opacity="0.6"/>
+    </g>
+    <circle r="22" fill="#FFFBEB"/>
+    <circle r="10" fill="#FBBF24"/>
+  </g>
+
+  <!-- water reflection -->
+  <g transform="translate(600 540)" opacity="0.18" fill="#10B981">
+    <ellipse cx="0" cy="0" rx="200" ry="10"/>
+    <ellipse cx="0" cy="20" rx="240" ry="6"/>
+    <ellipse cx="0" cy="38" rx="180" ry="4"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="600" y="700" font-family="Georgia, serif" font-size="56" font-weight="500" fill="#065F46" text-anchor="middle">Lumen Yoga</text>
+  <text x="600" y="740" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#047857" text-anchor="middle" letter-spacing="4">WELLNESS · STUDIO</text>
+</svg>

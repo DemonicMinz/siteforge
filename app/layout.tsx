@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, Fraunces } from "next/font/google";
-import { ThemeProvider } from "@/components/theme-provider";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { StickyCtaMobile } from "@/components/StickyCtaMobile";
 import "./globals.css";
@@ -60,20 +59,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      suppressHydrationWarning
-      className={`${inter.variable} ${fraunces.variable}`}
+      className={`dark ${inter.variable} ${fraunces.variable}`}
+      style={{ colorScheme: "dark" }}
     >
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="light"
-          enableSystem
-          disableTransitionOnChange
-        >
-          <ScrollProgress />
-          {children}
-          <StickyCtaMobile />
-        </ThemeProvider>
+        <ScrollProgress />
+        {children}
+        <StickyCtaMobile />
       </body>
     </html>
   );

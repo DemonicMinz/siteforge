@@ -3,7 +3,6 @@
 import * as React from "react";
 import { Menu, X, ArrowUpRight, Calendar } from "lucide-react";
 import { Logo } from "@/components/Logo";
-import { ThemeToggle } from "@/components/ThemeToggle";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -58,12 +57,9 @@ export function Nav() {
                 {l.label}
               </a>
             ))}
-            <span className="mx-2 h-5 w-px bg-border" aria-hidden="true" />
-            <ThemeToggle />
           </nav>
 
           <div className="flex items-center gap-1 md:hidden">
-            <ThemeToggle />
             <Button
               variant="ghost"
               size="icon"

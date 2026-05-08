@@ -34,61 +34,64 @@ export function Nav() {
   }, [open]);
 
   return (
-    <header
-      className={cn(
-        "sticky top-0 z-50 w-full transition-all",
-        scrolled
-          ? "border-b border-border/60 bg-background/75 backdrop-blur-md"
-          : "bg-transparent"
-      )}
-    >
-      <div className="container flex h-16 items-center justify-between md:h-20">
-        <a href="#" className="flex items-center" aria-label="SiteForge home">
-          <Logo />
-        </a>
+    <>
+      <header
+        className={cn(
+          "sticky top-0 z-50 w-full transition-all",
+          scrolled || open
+            ? "border-b border-border/60 bg-background/85 backdrop-blur-md"
+            : "bg-transparent"
+        )}
+      >
+        <div className="container flex h-16 items-center justify-between md:h-20">
+          <a href="#" className="flex items-center" aria-label="SiteForge home">
+            <Logo />
+          </a>
 
-        <nav className="hidden items-center gap-1 md:flex">
-          {links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              className="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+          <nav className="hidden items-center gap-1 md:flex">
+            {links.map((l) => (
+              <a
+                key={l.href}
+                href={l.href}
+                className="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+              >
+                {l.label}
+              </a>
+            ))}
+            <span className="mx-2 h-5 w-px bg-border" aria-hidden="true" />
+            <ThemeToggle />
+          </nav>
+
+          <div className="flex items-center gap-1 md:hidden">
+            <ThemeToggle />
+            <Button
+              variant="ghost"
+              size="icon"
+              aria-label={open ? "Close menu" : "Open menu"}
+              aria-expanded={open}
+              aria-controls="mobile-menu"
+              onClick={() => setOpen((v) => !v)}
             >
-              {l.label}
-            </a>
-          ))}
-          <span className="mx-2 h-5 w-px bg-border" aria-hidden="true" />
-          <ThemeToggle />
-        </nav>
-
-        <div className="flex items-center gap-1 md:hidden">
-          <ThemeToggle />
-          <Button
-            variant="ghost"
-            size="icon"
-            aria-label={open ? "Close menu" : "Open menu"}
-            aria-expanded={open}
-            aria-controls="mobile-menu"
-            onClick={() => setOpen((v) => !v)}
-          >
-            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </Button>
+              {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            </Button>
+          </div>
         </div>
-      </div>
+      </header>
 
-      {/* Mobile full-screen menu */}
+      {/* Mobile full-screen menu — rendered as a root sibling to escape the header's stacking context */}
       <div
         id="mobile-menu"
         className={cn(
-          "fixed inset-0 top-16 z-40 origin-top bg-background transition-all duration-300 md:hidden",
+          "fixed inset-x-0 top-16 bottom-0 z-[55] bg-background transition-opacity duration-300 md:hidden",
           open
             ? "pointer-events-auto opacity-100"
             : "pointer-events-none opacity-0"
         )}
+        style={{ backgroundColor: "hsl(var(--background))" }}
         aria-hidden={!open}
       >
-        <div className="container flex h-[calc(100vh-4rem)] flex-col">
-          <nav className="flex flex-1 flex-col pt-6">
+        <div className="container flex h-[calc(100dvh-4rem)] flex-col">
+          <nav className="flex flex-1 flex-col pt-4">
             {links.map((l, i) => (
               <a
                 key={l.href}
@@ -133,6 +136,6 @@ export function Nav() {
           </div>
         </div>
       </div>
-    </header>
+    </>
   );
 }
